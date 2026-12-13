@@ -1,3 +1,4 @@
+
 # CICD using GitHub actions
 
 name: CI/CD
@@ -42,7 +43,7 @@ jobs:
     - name: Run golangci-lint
       uses: golangci/golangci-lint-action@v7
       with:
-        version: v2.1.6
+        version: v2.16.0
   
   push:
     runs-on: ubuntu-latest
