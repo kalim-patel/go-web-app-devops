@@ -28,7 +28,8 @@ The main objective of this project is to implement containerization, CI/CD autom
 
 ## Project Workflow
 
-```GitHub Repository
+```text
+GitHub Repository
         |
         v
   GitHub Actions
