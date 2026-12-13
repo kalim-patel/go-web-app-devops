@@ -1,24 +1,12 @@
 # Go Web Application – DevOps CI/CD & GitOps Project
 
-# Go Web Application
+## Go Web Application
 
 This is a simple website written in Golang. It uses the `net/http` package to serve HTTP requests.
-
-## Running the server
-
-To run the server, execute the following command:
-
-```bash
-go run main.go
-```
-
-The server will start on port 8080. You can access it by navigating to `http://localhost:8080/courses` in your web browser.
 
 ## Looks like this
 
 ![Website](static/images/golang-website.png)
-
-
 
 ## Project Overview
 
@@ -49,20 +37,21 @@ GitHub Repository
     v
 GitHub Actions
     |
-    +-- Build & Test Go Application
+    +---- Build & Test Go Application
     |
-    +-- Code Quality Analysis
-    |
-    +-- Build Docker Image
+    +---- Code Quality Analysis
     |
     v
-Docker Hub
+Build Docker Image
+    |
+    v
+Push Image to Docker Hub
     |
     v
 Update Helm Chart Image Tag
     |
     v
-GitHub Repository
+Commit Changes to GitHub
     |
     v
 Argo CD (GitOps)
@@ -90,7 +79,7 @@ Go Web Application
 - Created an Amazon EKS cluster using eksctl.
 - Deployed the application using Kubernetes Deployment and Service manifests.
 - Configured NGINX Ingress to route external traffic to the application.
-- Used AWS Load Balancer integration to expose the application.
+- Exposed the NGINX Ingress Controller through an AWS-provisioned LoadBalancer service for external access.
 
 ### 3. Helm
 
@@ -140,6 +129,7 @@ go-web-app-devops/
 ├── static/
 ├── Dockerfile
 ├── main.go
+├── main_test.go
 ├── go.mod
 └── README.md
 ```
@@ -190,7 +180,3 @@ The GitHub Actions workflow uses repository secrets for Docker Hub authenticatio
 - `TOKEN`
 
 These credentials are stored securely in GitHub repository settings and are not included in the source code.
-
-
-
-
