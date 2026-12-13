@@ -28,7 +28,7 @@ The main objective of this project is to implement containerization, CI/CD autom
 
 ## Project Workflow
 
-GitHub Repository
+```GitHub Repository
         |
         v
   GitHub Actions
@@ -61,6 +61,7 @@ GitHub Repository
         |
         v
   Go Web Application
+```
 
 ## Key Implementations
 
