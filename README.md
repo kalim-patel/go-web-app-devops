@@ -28,43 +28,39 @@ The main objective of this project is to implement containerization, CI/CD autom
 
 ## Project Workflow
 
-```text
-Developer
-    |
-    v
 GitHub Repository
-    |
-    v
-GitHub Actions
-    |
-    +---- Build & Test Go Application
-    |
-    +---- Code Quality Analysis
-    |
-    v
-Build Docker Image
-    |
-    v
-Push Image to Docker Hub
-    |
-    v
-Update Helm Chart Image Tag
-    |
-    v
-Commit Changes to GitHub
-    |
-    v
-Argo CD (GitOps)
-    |
-    v
-Amazon EKS
-    |
-    v
-Kubernetes Deployment
-    |
-    v
-Go Web Application
-```
+        |
+        v
+  GitHub Actions
+        |
+        +----------------------------+
+        |                            |
+        v                            v
+  Build & Test              Code Quality Analysis
+        |
+        v
+  Build Docker Image
+        |
+        v
+  Push Image to Docker Hub
+        |
+        v
+  Update Helm Chart Image Tag
+        |
+        v
+  Commit Changes to GitHub
+        |
+        v
+      Argo CD
+        |
+        v
+    Amazon EKS
+        |
+        v
+ Kubernetes Deployment
+        |
+        v
+  Go Web Application
 
 ## Key Implementations
 
